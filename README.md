@@ -89,10 +89,6 @@ EvtxExporterCLI -i "*.evtx" -l Error -l Critical --start-time "2026-01-01" -f js
 
 Provider databases contain event message templates for resolving descriptions when analyzing logs from another machine. Use databases from [EventLogExpert](https://github.com/microsoft/EventLogExpert).
 
-Available databases:
-- `Windows 2022.db`, `Windows 2019.db`, `Windows 2016.db`, `Windows 2012R2.db`
-- `Exchange 2019.db`, `Exchange 2016.db`
-- `SQL 2017.db`
 
 ```bash
 # Load all databases from a folder
