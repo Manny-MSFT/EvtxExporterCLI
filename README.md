@@ -74,7 +74,7 @@ EvtxExporterCLI -i "*.evtx" -l Error -l Critical --start-time "2026-01-01" -f js
 | `--input` | `-i` | Input EVTX file(s). Supports wildcards (`*.evtx`) |
 | `--output` | `-o` | Output file path. If omitted, creates per-file output |
 | `--format` | `-f` | Output format: `csv`, `txt`, or `json` (default: csv) |
-| `--database` | `-d` | Provider database file(s). Supports wildcards (`*.db`) |
+| `--database` | `-d` | (Optional) Provider database file(s). Supports wildcards (`*.db`) |
 | `--level` | `-l` | Filter by level: Critical, Error, Warning, Information, Verbose |
 | `--source` | `-s` | Filter by source/provider name (supports `*` wildcard) |
 | `--id` | | Filter by event ID(s) |
